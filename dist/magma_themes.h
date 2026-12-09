@@ -3435,6 +3435,42 @@
 #define MT_NEAPOLITAN_P_VANILLA 0xfdf5e6ffu
 #define MT_NEAPOLITAN_P_VANILLA_TV 0xfdf5e6ffu
 
+/* Houseplant */
+#define MT_HOUSEPLANT_BG 0x1d2a1fffu
+#define MT_HOUSEPLANT_BG_TV 0x1d2a1fffu
+#define MT_HOUSEPLANT_SURFACE 0x3b5a40ffu
+#define MT_HOUSEPLANT_SURFACE_TV 0x3b5a40ffu
+#define MT_HOUSEPLANT_TEXT 0xf3ead2ffu
+#define MT_HOUSEPLANT_TEXT_TV 0xf3ead2ffu
+#define MT_HOUSEPLANT_MUTED 0xd9cdb4ffu
+#define MT_HOUSEPLANT_MUTED_TV 0xd9cdb4ffu
+#define MT_HOUSEPLANT_ACCENT 0x7bbf5affu
+#define MT_HOUSEPLANT_ACCENT_TV 0x7bbf5affu
+#define MT_HOUSEPLANT_ACCENT2 0xd9824fffu
+#define MT_HOUSEPLANT_ACCENT2_TV 0xd9824fffu
+#define MT_HOUSEPLANT_P_SOIL 0x1d2a1fffu
+#define MT_HOUSEPLANT_P_SOIL_TV 0x1d2a1fffu
+#define MT_HOUSEPLANT_P_MOSS 0x3b5a40ffu
+#define MT_HOUSEPLANT_P_MOSS_TV 0x3b5a40ffu
+#define MT_HOUSEPLANT_P_FRAME 0x4a4a4affu
+#define MT_HOUSEPLANT_P_FRAME_TV 0x4a4a4affu
+#define MT_HOUSEPLANT_P_DEEP_LEAF 0x1f4a2cffu
+#define MT_HOUSEPLANT_P_DEEP_LEAF_TV 0x1f4a2cffu
+#define MT_HOUSEPLANT_P_LEAF 0x7bbf5affu
+#define MT_HOUSEPLANT_P_LEAF_TV 0x7bbf5affu
+#define MT_HOUSEPLANT_P_NEW_LEAF 0xb5de7affu
+#define MT_HOUSEPLANT_P_NEW_LEAF_TV 0xb5de7affu
+#define MT_HOUSEPLANT_P_TERRACOTTA 0xd9824fffu
+#define MT_HOUSEPLANT_P_TERRACOTTA_TV 0xd9824fffu
+#define MT_HOUSEPLANT_P_PLASTER 0xd9cdb4ffu
+#define MT_HOUSEPLANT_P_PLASTER_TV 0xd9cdb4ffu
+#define MT_HOUSEPLANT_P_PAPER 0xf3ead2ffu
+#define MT_HOUSEPLANT_P_PAPER_TV 0xf3ead2ffu
+#define MT_HOUSEPLANT_P_LINEN 0xf6f3eaffu
+#define MT_HOUSEPLANT_P_LINEN_TV 0xf6f3eaffu
+#define MT_HOUSEPLANT_P_INK 0x2a2118ffu
+#define MT_HOUSEPLANT_P_INK_TV 0x2a2118ffu
+
 /* Cotton Candy */
 #define MT_COTTON_CANDY_BG 0xfdf3f8ffu
 #define MT_COTTON_CANDY_BG_TV 0xfdf3f8ffu
@@ -3475,7 +3511,7 @@
 #define MT_ROLE_ACCENT 4
 #define MT_ROLE_ACCENT2 5
 #define MT_ROLE_COUNT 6
-#define MAGMA_THEMES_COUNT 84
+#define MAGMA_THEMES_COUNT 85
 #define MAGMA_THEMES_PALETTE_MAX 49
 #ifdef MAGMA_THEMES_TABLE
 typedef struct MagmaTheme {
@@ -3652,6 +3688,8 @@ static const unsigned int MT_TABLE_CREAM_SODA_P[] = {0xfbf4e2ffu, 0xf2e5c3ffu, 0
 static const char *const MT_TABLE_CREAM_SODA_N[] = {"vanilla", "cream", "bubble", "amber", "cherry", "toffee", "caramel"};
 static const unsigned int MT_TABLE_NEAPOLITAN_P[] = {0x1c110bffu, 0x2b1a11ffu, 0x4b3121ffu, 0xc24868ffu, 0xff86a3ffu, 0xbea38affu, 0xebcb8bffu, 0xfdf5e6ffu};
 static const char *const MT_TABLE_NEAPOLITAN_N[] = {"chocolate", "cocoa", "wafer", "berry", "strawberry", "malt", "bean", "vanilla"};
+static const unsigned int MT_TABLE_HOUSEPLANT_P[] = {0x1d2a1fffu, 0x3b5a40ffu, 0x4a4a4affu, 0x1f4a2cffu, 0x7bbf5affu, 0xb5de7affu, 0xd9824fffu, 0xd9cdb4ffu, 0xf3ead2ffu, 0xf6f3eaffu, 0x2a2118ffu};
+static const char *const MT_TABLE_HOUSEPLANT_N[] = {"soil", "moss", "frame", "deep-leaf", "leaf", "new-leaf", "terracotta", "plaster", "paper", "linen", "ink"};
 static const unsigned int MT_TABLE_COTTON_CANDY_P[] = {0xfdf3f8ffu, 0xf6e2efffu, 0xe4ccecffu, 0xcf2f7bffu, 0x2577c6ffu, 0x6c4868ffu, 0x2d1530ffu};
 static const char *const MT_TABLE_COTTON_CANDY_N[] = {"sugar", "fluff", "cloud", "pink", "blue", "stick", "grape"};
 static const MagmaTheme MAGMA_THEMES[MAGMA_THEMES_COUNT] = {
@@ -3738,6 +3776,7 @@ static const MagmaTheme MAGMA_THEMES[MAGMA_THEMES_COUNT] = {
     {"orange-soda", "Orange Soda", {0x0c1424ffu, 0x16233affu, 0xfff4e4ffu, 0x9fb2cdffu, 0xff8b24ffu, 0xffd84dffu}, MT_TABLE_ORANGE_SODA_P, MT_TABLE_ORANGE_SODA_N, 8},
     {"cream-soda", "Cream Soda", {0xfbf4e2ffu, 0xf2e5c3ffu, 0x3a2210ffu, 0x71503affu, 0xa85d06ffu, 0xb8304fffu}, MT_TABLE_CREAM_SODA_P, MT_TABLE_CREAM_SODA_N, 7},
     {"neapolitan", "Neapolitan", {0x1c110bffu, 0x2b1a11ffu, 0xfdf5e6ffu, 0xbea38affu, 0xff86a3ffu, 0xebcb8bffu}, MT_TABLE_NEAPOLITAN_P, MT_TABLE_NEAPOLITAN_N, 8},
+    {"houseplant", "Houseplant", {0x1d2a1fffu, 0x3b5a40ffu, 0xf3ead2ffu, 0xd9cdb4ffu, 0x7bbf5affu, 0xd9824fffu}, MT_TABLE_HOUSEPLANT_P, MT_TABLE_HOUSEPLANT_N, 11},
     {"cotton-candy", "Cotton Candy", {0xfdf3f8ffu, 0xf6e2efffu, 0x2d1530ffu, 0x6c4868ffu, 0xcf2f7bffu, 0x2577c6ffu}, MT_TABLE_COTTON_CANDY_P, MT_TABLE_COTTON_CANDY_N, 7},
 };
 #endif

@@ -1939,6 +1939,27 @@
   --mt-p-vanilla: #fdf5e6;
 }
 
+/* Houseplant */
+[data-magma-theme="houseplant"] {
+  --mt-bg: #1d2a1f;
+  --mt-surface: #3b5a40;
+  --mt-text: #f3ead2;
+  --mt-muted: #d9cdb4;
+  --mt-accent: #7bbf5a;
+  --mt-accent2: #d9824f;
+  --mt-p-soil: #1d2a1f;
+  --mt-p-moss: #3b5a40;
+  --mt-p-frame: #4a4a4a;
+  --mt-p-deep-leaf: #1f4a2c;
+  --mt-p-leaf: #7bbf5a;
+  --mt-p-new-leaf: #b5de7a;
+  --mt-p-terracotta: #d9824f;
+  --mt-p-plaster: #d9cdb4;
+  --mt-p-paper: #f3ead2;
+  --mt-p-linen: #f6f3ea;
+  --mt-p-ink: #2a2118;
+}
+
 /* Cotton Candy */
 [data-magma-theme="cotton-candy"] {
   --mt-bg: #fdf3f8;

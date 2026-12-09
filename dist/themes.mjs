@@ -2192,6 +2192,30 @@ export const THEMES = {
       "vanilla": "#fdf5e6"
     }
   },
+  "houseplant": {
+    "name": "Houseplant",
+    "roles": {
+      "bg": "#1d2a1f",
+      "surface": "#3b5a40",
+      "text": "#f3ead2",
+      "muted": "#d9cdb4",
+      "accent": "#7bbf5a",
+      "accent2": "#d9824f"
+    },
+    "palette": {
+      "soil": "#1d2a1f",
+      "moss": "#3b5a40",
+      "frame": "#4a4a4a",
+      "deep-leaf": "#1f4a2c",
+      "leaf": "#7bbf5a",
+      "new-leaf": "#b5de7a",
+      "terracotta": "#d9824f",
+      "plaster": "#d9cdb4",
+      "paper": "#f3ead2",
+      "linen": "#f6f3ea",
+      "ink": "#2a2118"
+    }
+  },
   "cotton-candy": {
     "name": "Cotton Candy",
     "family": "treat",

@@ -1,0 +1,82 @@
+{
+  "name": "Houseplant",
+  "prefix": "hp",
+  "palette": [
+    {
+      "var": "--hp-soil",
+      "value": "#1d2a1f",
+      "label": "Soil"
+    },
+    {
+      "var": "--hp-moss",
+      "value": "#3b5a40",
+      "label": "Moss"
+    },
+    {
+      "var": "--hp-frame",
+      "value": "#4a4a4a",
+      "label": "Frame"
+    },
+    {
+      "var": "--hp-deep-leaf",
+      "value": "#1f4a2c",
+      "label": "Deep Leaf"
+    },
+    {
+      "var": "--hp-leaf",
+      "value": "#7bbf5a",
+      "label": "Leaf"
+    },
+    {
+      "var": "--hp-new-leaf",
+      "value": "#b5de7a",
+      "label": "New Leaf"
+    },
+    {
+      "var": "--hp-terracotta",
+      "value": "#d9824f",
+      "label": "Terracotta"
+    },
+    {
+      "var": "--hp-plaster",
+      "value": "#d9cdb4",
+      "label": "Plaster"
+    },
+    {
+      "var": "--hp-paper",
+      "value": "#f3ead2",
+      "label": "Tag Paper"
+    },
+    {
+      "var": "--hp-linen",
+      "value": "#f6f3ea",
+      "label": "Linen"
+    },
+    {
+      "var": "--hp-ink",
+      "value": "#2a2118",
+      "label": "Ink"
+    }
+  ],
+  "roles": {
+    "bg": "--hp-soil",
+    "surface": "--hp-moss",
+    "text": "--hp-paper",
+    "muted": "--hp-plaster",
+    "accent": "--hp-leaf",
+    "accent2": "--hp-terracotta"
+  },
+  "rolesFrom": "hand",
+  "web": {
+    "section": "home",
+    "bodyClass": null,
+    "prefix": "hp",
+    "file": "home/atrium/atrium.css",
+    "nav": {
+      "accent": "#7bbf5a",
+      "glow": "rgba(123, 191, 90, 0.4)",
+      "brand": "#b5de7a",
+      "brandGlow": "rgba(181, 222, 122, 0.6)"
+    }
+  }
+}
